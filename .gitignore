@@ -1,0 +1,11 @@
+# Stage only reviewed release files.
+/*
+!/.gitignore
+!/README.md
+!/SKILL.md
+!/agents/
+/agents/*
+!/agents/openai.yaml
+!/scripts/
+/scripts/*
+!/scripts/diagnose.py

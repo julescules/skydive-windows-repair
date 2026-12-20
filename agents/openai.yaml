@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skydive 故障排查与修复"
+  short_description: "排查 Windows 上的 Skydive 启动权限、任务库、双显卡捕获和连接延迟"
+  default_prompt: "使用 $skydive-windows-repair 按当前报错排查 Skydive，修复已确认的问题并验证会话。"
